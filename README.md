@@ -131,7 +131,9 @@ In figure, we visualize some segmentation annotations from the three subsets in 
 
 # Statement
 
-This project is for research purpose only. For any other questions please contact [d_wang@whu.edu.cn](mailto:d_wang@whu.edu.cn).
+Di Wang's original code and documentation are licensed under [MITNC-1.0](LICENSE). The research-only restriction remains in place for project datasets and model checkpoints. Third-party materials retain their original terms.
+
+For any other questions please contact [d_wang@whu.edu.cn](mailto:d_wang@whu.edu.cn).
 
 
 
